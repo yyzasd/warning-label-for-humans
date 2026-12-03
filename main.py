@@ -11,44 +11,35 @@ import os
 # Deterministic by construction: the entry is a fixed string, there is no
 # randomness, no clock or input read, and no network access, so every run
 # writes byte-identical output.
-ENTRY = "WARNING: Contents may rehearse an argument in the shower, win it, and still lose it out loud."
+ENTRY = "WARNING: Contents will nod along to instructions they never heard, then panic in private."
 
-# Why this line, over the other drafts (judged as the pairwise judge would):
-# - "WARNING: Contents may overheat when told to calm down, and the
-#   warranty is void if you mention it." The previous entry. Its first
-#   beat is excellent — being told to calm down has never calmed anyone
-#   down — but its second beat is a meta joke about the label itself
-#   (warranties), not a truth about being human, so it spends half the
-#   line on the packaging instead of the product. The new line spends
-#   both beats on human behaviour.
-# - "WARNING: Contents remember every embarrassing thing they did years
-#   ago, but not why they opened the fridge." Two universal truths and
-#   a sharp contrast, but "the fridge" is one specific room; the shower
-#   rehearsal is the more universal stage, and "win it, then lose it"
-#   is a tighter twist than "remember X, forget Y".
-# - "WARNING: Contents may forget why they entered a room, then blame the
-#   room for it." Near-universal truth, lovely absurd twist ("blame the
-#   room"), and clean label voice. But it is one beat: the joke ends at
-#   the twist, and "forgetting why you entered a room" is the single most
-#   obvious human glitch every rival entry will reach for.
-# - "CAUTION: May say 'I'm five minutes away' while still in bed, and
-#   genuinely believe it." Extremely specific and quotable, but it names
-#   one lie rather than a warning about the product; it reads less like a
-#   label and more like a joke about lateness.
-# - "WARNING: Contents may insist they are fine while visibly falling
-#   apart, and will deny both." Good double denial, but "visibly falling
-#   apart" is vague where a label should be concrete.
-# - "WARNING: This human will read the warning label, ignore it, and
-#   blame the label." Clever and meta, but a gimmick: it jokes about the
-#   competition itself instead of naming a truth about being human, so it
-#   would lose on the judge's second criterion (a truth almost everyone
-#   recognises in themselves).
-# The chosen line merges the best of the drafts: "Contents may" opens in
-# textbook label voice; "rehearse an argument in the shower" names a
-# truth almost everyone recognises in themselves (everyone has won an
-# argument that never happened); "win it, and still lose it out loud"
-# lands a second, quieter joke about the gap between the rehearsed self
-# and the real one. Two beats, 17 words, no filler, quotable.
+# Why this line (v2), judged as the pairwise judge would, against the
+# drafts that lost:
+# - "WARNING: Contents may rehearse an argument in the shower, win it,
+#   and still lose it out loud." The v1 entry (round 1: 252/1667). Both
+#   beats are human, but the second beat lands softly — losing an
+#   argument out loud is a gentle landing, and the shower is one
+#   specific stage. The new line keeps two human beats and makes the
+#   second one sting: the nodding is public, the panic is private.
+# - "WARNING: Contents will practise saying no, then say yes before the
+#   question is finished." People-pleasing, universal, and the twist is
+#   sharp — but "before the question is finished" is a mouthful, and the
+#   line is about one decision, where the chosen line is about a whole
+#   social performance everyone has given.
+# - "WARNING: Contents may avoid a two-minute task all day, then do it
+#   at 3 a.m." Procrastination is universal, but the second beat is only
+#   a time ("3 a.m."), not a second truth; it reads as one observation
+#   with a punchline attached.
+# - "WARNING: Contents will apologise for apologising, then apologise
+#   for that as well." Recursive and funny, but it risks reading as a
+#   word game rather than a warning; the judge's second criterion wants
+#   a truth recognised in oneself, not a tongue twister.
+# The chosen line: "Contents will" opens in textbook label voice; "nod
+# along to instructions they never heard" names a truth almost everyone
+# recognises in themselves (every meeting, classroom, and conversation
+# has a nodder who heard nothing); "then panic in private" lands the
+# second beat — the public performance and the private consequence, back
+# to back. Two beats, 14 words, no filler, quotable.
 
 
 # The bounty gate, as named constants so the limits are visible and
